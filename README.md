@@ -72,7 +72,7 @@ MCPWeatherClient（客户端）/host
 ```
 .
 ├── client.py              # MCP 客户端主程序
-├── weather_server.py      # 示例 MCP Server（需自行实现）
+├── mcp_weather_server.py      # 示例 MCP Server（需自行实现）
 ├── .env                   # 环境变量配置
 └── README.md
 ```
@@ -107,7 +107,7 @@ MODEL=gpt-4o-mini或者其他模型
 # 🚀 运行方式
 
 ```bash
-python client.py weather_server.py
+python client.py mcp_weather_server.py
 ```
 
 运行后：
